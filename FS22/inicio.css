@@ -1,0 +1,46 @@
+body{
+    background-color: #232323;
+}
+
+header{
+    color: #adadad;
+    font-family: impact;
+    font-size: xx-large;
+    text-align: center;
+    text-decoration: underline;
+    text-transform: uppercase;
+}
+
+main{
+    font-size: larger;
+    color: #7c7c7c;
+    font-family: impact;
+    text-align: center;
+}
+
+footer{
+    font-family: impact;
+    font-size: larger;
+    text-align: center;
+    color: #7c7c7c;
+
+}
+
+b{
+    color: #afafaf;
+    display: inline-block;
+    background-color: #1a1a1a;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    padding: 32px;
+    height: 32px;
+    border-radius: 8px;
+}
+
+p{
+    display: inline;
+}
+
+a{
+    color: #afafaf;
+}

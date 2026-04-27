@@ -1,0 +1,21 @@
+body{
+    background-color: #232323;
+}
+
+header{
+    color: #adadad;
+    font-family: impact;
+    font-size: xx-large;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+main{
+    font-size: larger;
+    color: #7c7c7c;
+    font-family: impact;
+}
+
+a{
+    color: #adadad;
+}
